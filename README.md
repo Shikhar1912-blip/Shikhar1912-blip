@@ -32,24 +32,7 @@
 ![VectorDB](https://img.shields.io/badge/Vector_DBs-0d1117?style=for-the-badge&logo=pinecone&logoColor=58a6ff)
 ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=8b949e)
 
----
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Shikhar1912-blip&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=8b949e" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shikhar1912-blip&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" width="48%" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Shikhar1912-blip&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=bc8cff&currStreakLabel=8b949e)](https://git.io/streak-stats)
-
-</div>
-
----
 
 ### 🌐 Connect with Me
 
