@@ -36,9 +36,9 @@
 
 ### 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff)](YOUR_LINKEDIN_URL)
+[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff](https://www.linkedin.com/in/shikhar-varshney-8a018b320/))](YOUR_LINKEDIN_URL)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=bc8cff)](YOUR_PORTFOLIO_URL)
-[![Gmail](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=f0a500)](mailto:YOUR_EMAIL)
+[![Gmail](shikharvarshney58@gmail.com)](mailto:YOUR_EMAIL)
 
 ---
 
